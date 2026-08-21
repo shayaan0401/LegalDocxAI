@@ -1,0 +1,71 @@
+{
+  "document_name": "TakeHomeTestSET.docx",
+  "word_count": 1691,
+  "classification": {
+    "document_type": "None",
+    "confidence": 0.0,
+    "matched_keywords": [],
+    "all_scores": {},
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "summary": {
+    "document_name": "4e010b399f594e7995ee5b19722b09ed.docx",
+    "document_type": "None",
+    "summary": "This document describes three software development models: the Waterfall model, the Incremental model, and the Rapid Application Development (RAD) model. The Waterfall model is a traditional, sequential approach, while the Incremental model combines elements of the Waterfall model in an iterative fashion. The RAD model emphasizes a short development cycle and is suitable for projects with modularized requirements. Each model has its advantages and disadvantages, and the choice of model depends on the specific project needs.",
+    "important_headings": [
+      "Waterfall Model",
+      "Incremental Model",
+      "RAD Model",
+      "Advantages",
+      "Disadvantages",
+      "Software Development Life Cycle"
+    ],
+    "summary_word_count": 76,
+    "word_count": 1691,
+    "number_of_headings": 0,
+    "number_of_tables": 0,
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "clauses": {
+    "document_name": "4e010b399f594e7995ee5b19722b09ed.docx",
+    "document_type": "None",
+    "number_of_found_clauses": 0,
+    "number_of_missing_clauses": 11,
+    "found_clauses": [],
+    "missing_clauses": [
+      "Payment Clause",
+      "Termination Clause",
+      "Confidentiality Clause",
+      "Arbitration Clause",
+      "Notice Period Clause",
+      "Liability Clause",
+      "Intellectual Property Rights Clause",
+      "Indemnity Clause",
+      "Jurisdiction Clause",
+      "Force Majeure Clause",
+      "Dispute Resolution Clause"
+    ],
+    "clause_summary": {
+      "Payment Clause": "Missing",
+      "Termination Clause": "Missing",
+      "Confidentiality Clause": "Missing",
+      "Arbitration Clause": "Missing",
+      "Notice Period Clause": "Missing",
+      "Liability Clause": "Missing",
+      "Intellectual Property Rights Clause": "Missing",
+      "Indemnity Clause": "Missing",
+      "Jurisdiction Clause": "Missing",
+      "Force Majeure Clause": "Missing",
+      "Dispute Resolution Clause": "Missing"
+    },
+    "matched_keywords": {},
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "used_ai": true,
+  "ai_fallback_triggered": false,
+  "pipeline_status": "success",
+  "document_id": "4e010b399f594e7995ee5b19722b09ed"
+}

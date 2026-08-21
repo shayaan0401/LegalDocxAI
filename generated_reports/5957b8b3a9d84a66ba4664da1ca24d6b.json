@@ -1,0 +1,89 @@
+{
+  "document_name": "rental-agreement-79988831.docx",
+  "word_count": 269,
+  "classification": {
+    "document_type": "Lease / Rental Agreement",
+    "confidence": 0.78,
+    "matched_keywords": [
+      "landlord",
+      "tenant",
+      "rental agreement",
+      "monthly rent",
+      "security deposit"
+    ],
+    "all_scores": {
+      "Lease / Rental Agreement": 14,
+      "Terms and Conditions": 3,
+      "Non-Disclosure Agreement (NDA)": 1
+    },
+    "method": "rule_based",
+    "fallback_used": true,
+    "fallback_reason": "Groq API call failed:\nError code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+  },
+  "summary": {
+    "document_name": "5957b8b3a9d84a66ba4664da1ca24d6b.docx",
+    "document_type": "Lease / Rental Agreement",
+    "summary": "This document appears to be a Lease / Rental Agreement. No distinct section headings were found to summarize further.",
+    "important_headings": [],
+    "summary_word_count": 19,
+    "word_count": 269,
+    "number_of_headings": 0,
+    "number_of_tables": 0,
+    "method": "rule_based",
+    "fallback_used": true,
+    "fallback_reason": "Groq API call failed:\nError code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+  },
+  "clauses": {
+    "document_name": "5957b8b3a9d84a66ba4664da1ca24d6b.docx",
+    "document_type": "Lease / Rental Agreement",
+    "number_of_found_clauses": 3,
+    "number_of_missing_clauses": 8,
+    "found_clauses": [
+      "Termination Clause",
+      "Notice Period Clause",
+      "Jurisdiction Clause"
+    ],
+    "missing_clauses": [
+      "Payment Clause",
+      "Confidentiality Clause",
+      "Arbitration Clause",
+      "Liability Clause",
+      "Intellectual Property Rights Clause",
+      "Indemnity Clause",
+      "Force Majeure Clause",
+      "Dispute Resolution Clause"
+    ],
+    "clause_summary": {
+      "Payment Clause": "Missing",
+      "Termination Clause": "Present",
+      "Confidentiality Clause": "Missing",
+      "Arbitration Clause": "Missing",
+      "Notice Period Clause": "Present",
+      "Liability Clause": "Missing",
+      "Intellectual Property Rights Clause": "Missing",
+      "Indemnity Clause": "Missing",
+      "Jurisdiction Clause": "Present",
+      "Force Majeure Clause": "Missing",
+      "Dispute Resolution Clause": "Missing"
+    },
+    "matched_keywords": {
+      "Termination Clause": [
+        "termination",
+        "terminate"
+      ],
+      "Notice Period Clause": [
+        "written notice"
+      ],
+      "Jurisdiction Clause": [
+        "governing law"
+      ]
+    },
+    "method": "rule_based",
+    "fallback_used": true,
+    "fallback_reason": "Groq API call failed:\nError code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+  },
+  "used_ai": true,
+  "ai_fallback_triggered": true,
+  "pipeline_status": "success",
+  "document_id": "5957b8b3a9d84a66ba4664da1ca24d6b"
+}

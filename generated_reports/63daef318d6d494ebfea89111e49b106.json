@@ -1,0 +1,96 @@
+{
+  "document_name": "loan-agreement-b04f6953.docx",
+  "word_count": 295,
+  "classification": {
+    "document_type": "Loan Agreement",
+    "confidence": 0.99,
+    "matched_keywords": [
+      "Loan Agreement",
+      "Lender",
+      "Borrower",
+      "Loan amount",
+      "Repayment Terms",
+      "Interest Rate",
+      "Security Provisions",
+      "Governing Law and Jurisdiction"
+    ],
+    "all_scores": {},
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "summary": {
+    "document_name": "63daef318d6d494ebfea89111e49b106.docx",
+    "document_type": "Loan Agreement",
+    "summary": "This document is a Loan Agreement between Shayaan Shaikh (Lender) and Tanish Agre (Borrower) for a loan of ₹25,000. The agreement outlines the loan terms, repayment terms, interest rate, and security provisions. The loan is to be repaid within 6 months with a 12% per annum interest rate. The agreement is governed by the laws of Maharashtra.",
+    "important_headings": [
+      "Introduction",
+      "Loan Terms",
+      "Repayment Terms",
+      "Interest Rate",
+      "Security Provisions",
+      "Termination",
+      "Governing Law"
+    ],
+    "summary_word_count": 57,
+    "word_count": 295,
+    "number_of_headings": 0,
+    "number_of_tables": 0,
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "clauses": {
+    "document_name": "63daef318d6d494ebfea89111e49b106.docx",
+    "document_type": "Loan Agreement",
+    "number_of_found_clauses": 4,
+    "number_of_missing_clauses": 7,
+    "found_clauses": [
+      "Payment Clause",
+      "Notice Period Clause",
+      "Jurisdiction Clause",
+      "Termination Clause"
+    ],
+    "missing_clauses": [
+      "Confidentiality Clause",
+      "Arbitration Clause",
+      "Liability Clause",
+      "Intellectual Property Rights Clause",
+      "Indemnity Clause",
+      "Force Majeure Clause",
+      "Dispute Resolution Clause"
+    ],
+    "clause_summary": {
+      "Payment Clause": "Present",
+      "Termination Clause": "Present",
+      "Confidentiality Clause": "Missing",
+      "Arbitration Clause": "Missing",
+      "Notice Period Clause": "Present",
+      "Liability Clause": "Missing",
+      "Intellectual Property Rights Clause": "Missing",
+      "Indemnity Clause": "Missing",
+      "Jurisdiction Clause": "Present",
+      "Force Majeure Clause": "Missing",
+      "Dispute Resolution Clause": "Missing"
+    },
+    "matched_keywords": {
+      "Payment Clause": [
+        "The Borrower shall repay the Loan amount of ₹25,000",
+        "The repayment shall be made in installments"
+      ],
+      "Termination Clause": [
+        "Either party may terminate this Agreement"
+      ],
+      "Notice Period Clause": [
+        "by giving a written notice of 2 weeks"
+      ],
+      "Jurisdiction Clause": [
+        "shall be subject to the jurisdiction of the courts in Maharashtra"
+      ]
+    },
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "used_ai": true,
+  "ai_fallback_triggered": false,
+  "pipeline_status": "success",
+  "document_id": "63daef318d6d494ebfea89111e49b106"
+}

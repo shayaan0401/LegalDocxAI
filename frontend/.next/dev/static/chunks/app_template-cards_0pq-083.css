@@ -1,0 +1,187 @@
+/* [project]/app/template-cards.css [app-client] (css) */
+.template-card {
+  min-height: 205px;
+  padding: 18px;
+}
+
+.template-card h2 {
+  margin: 16px 0 8px;
+}
+
+.template-card.template-card h2 {
+  color: #fff;
+}
+
+.template-card p {
+  line-height: 1.5;
+}
+
+.template-card footer {
+  margin-top: 16px;
+  padding-top: 12px;
+}
+
+.template-category.category-property {
+  color: #66b9ff;
+  background: #102b43;
+  border-color: #21679f;
+}
+
+.template-category.category-finance {
+  color: #6ee6a8;
+  background: #103426;
+  border-color: #277a50;
+}
+
+.template-category.category-employment {
+  color: #ffb064;
+  background: #3b2414;
+  border-color: #9a5725;
+}
+
+.template-category.category-commercial {
+  color: #f8d56a;
+  background: #393014;
+  border-color: #907321;
+}
+
+.template-category.category-corporate {
+  color: #c6a4ff;
+  background: #2c1f45;
+  border-color: #7651ae;
+}
+
+.template-category:not(.category-property):not(.category-finance):not(.category-employment):not(.category-commercial):not(.category-corporate) {
+  color: #ff9ecc;
+  background: #3b1a2d;
+  border-color: #964669;
+}
+
+@media (min-width: 901px) {
+  .lex-shell {
+    display: block;
+  }
+
+  .lex-side {
+    z-index: 10;
+    width: 290px;
+    min-height: 0;
+    position: fixed;
+    inset: 0 auto 0 0;
+    overflow-y: auto;
+  }
+
+  .lex-main {
+    margin-left: 290px;
+  }
+}
+
+.manual-editor-modal {
+  z-index: 80;
+  background: #080811e8;
+  padding: 28px;
+  display: grid;
+  position: fixed;
+  inset: 0;
+}
+
+.manual-editor {
+  background: #171722;
+  border: 1px solid #4b416f;
+  border-radius: 14px;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  width: min(1120px, 100%);
+  height: min(860px, 100%);
+  margin: auto;
+  display: grid;
+  overflow: hidden;
+  box-shadow: 0 24px 70px #000b;
+}
+
+.manual-editor header, .manual-editor footer {
+  border-bottom: 1px solid #343248;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 22px;
+  display: flex;
+}
+
+.manual-editor footer {
+  color: #9693b6;
+  border-top: 1px solid #343248;
+  border-bottom: 0;
+  font-size: 13px;
+}
+
+.manual-editor h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.manual-editor header p {
+  color: #9a96b9;
+  margin: 5px 0 0;
+  font-size: 13px;
+}
+
+.manual-editor textarea {
+  resize: none;
+  color: #f7f2e9;
+  background: #101019;
+  border: 0;
+  outline: 0;
+  width: 100%;
+  min-height: 0;
+  padding: 30px;
+  font: 15px / 1.7 Consolas, monospace;
+}
+
+.manual-editor-error {
+  color: #ffacb6;
+  background: #351c25;
+  margin: 0;
+  padding: 9px 22px;
+  font-size: 13px;
+}
+
+.clear-history {
+  color: #fff;
+  background: #c84355;
+  border-color: #c84355;
+  width: auto;
+  margin-top: 10px;
+  display: inline-block;
+}
+
+.clear-history:hover {
+  background: #a93445;
+  border-color: #a93445;
+}
+
+@media (max-width: 700px) {
+  .manual-editor-modal {
+    padding: 0;
+  }
+
+  .manual-editor {
+    border-radius: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .manual-editor header, .manual-editor footer {
+    padding: 14px;
+  }
+
+  .manual-editor footer span {
+    display: none;
+  }
+
+  .manual-editor textarea {
+    padding: 18px;
+    font-size: 13px;
+  }
+}
+
+/*# sourceMappingURL=app_template-cards_0pq-083.css.map*/

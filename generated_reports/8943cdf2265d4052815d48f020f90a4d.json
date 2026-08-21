@@ -1,0 +1,102 @@
+{
+  "document_name": "loan-agreement-036c346d.docx",
+  "word_count": 344,
+  "classification": {
+    "document_type": "Loan Agreement",
+    "confidence": 0.99,
+    "matched_keywords": [
+      "Loan Agreement",
+      "Lender",
+      "Borrower",
+      "Loan Amount",
+      "Loan Tenure",
+      "Repayment Terms",
+      "Interest",
+      "Security Provisions",
+      "Default",
+      "Notice"
+    ],
+    "all_scores": {},
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "summary": {
+    "document_name": "8943cdf2265d4052815d48f020f90a4d.docx",
+    "document_type": "Loan Agreement",
+    "summary": "This document is a Loan Agreement between Shayaan (Lender) and Tanish (Borrower) for a house loan of Rs. 75,000. The agreement outlines the loan terms, repayment terms, security provisions, and default and notice procedures. The agreement is governed by the laws of the state of Maharashtra and any disputes will be resolved through arbitration. The document constitutes the entire agreement between the parties and can only be amended in writing signed by both parties.",
+    "important_headings": [
+      "Introduction",
+      "Loan Terms",
+      "Repayment Terms",
+      "Security Provisions",
+      "Default and Notice",
+      "Governing Law",
+      "Entire Agreement",
+      "Amendments"
+    ],
+    "summary_word_count": 74,
+    "word_count": 344,
+    "number_of_headings": 0,
+    "number_of_tables": 0,
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "clauses": {
+    "document_name": "8943cdf2265d4052815d48f020f90a4d.docx",
+    "document_type": "Loan Agreement",
+    "number_of_found_clauses": 5,
+    "number_of_missing_clauses": 6,
+    "found_clauses": [
+      "Payment Clause",
+      "Termination Clause",
+      "Notice Period Clause",
+      "Arbitration Clause",
+      "Jurisdiction Clause"
+    ],
+    "missing_clauses": [
+      "Confidentiality Clause",
+      "Liability Clause",
+      "Intellectual Property Rights Clause",
+      "Indemnity Clause",
+      "Force Majeure Clause",
+      "Dispute Resolution Clause"
+    ],
+    "clause_summary": {
+      "Payment Clause": "Present",
+      "Termination Clause": "Present",
+      "Confidentiality Clause": "Missing",
+      "Arbitration Clause": "Present",
+      "Notice Period Clause": "Present",
+      "Liability Clause": "Missing",
+      "Intellectual Property Rights Clause": "Missing",
+      "Indemnity Clause": "Missing",
+      "Jurisdiction Clause": "Present",
+      "Force Majeure Clause": "Missing",
+      "Dispute Resolution Clause": "Missing"
+    },
+    "matched_keywords": {
+      "Payment Clause": [
+        "The Borrower shall repay the Loan Amount along with interest",
+        "The Borrower shall repay the Loan Amount in equal monthly installments"
+      ],
+      "Termination Clause": [
+        "If the Borrower fails to make the payment within the notice period, the Lender may take such action as it deems fit to recover the Loan Amount"
+      ],
+      "Arbitration Clause": [
+        "Any disputes arising out of or in connection with this Agreement shall be resolved through arbitration"
+      ],
+      "Notice Period Clause": [
+        "the Lender may serve a notice on the Borrower requiring the Borrower to make the payment within 30 days from the date of the notice"
+      ],
+      "Jurisdiction Clause": [
+        "This Agreement shall be governed by and construed in accordance with the laws of the state of Maharashtra"
+      ]
+    },
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "used_ai": true,
+  "ai_fallback_triggered": false,
+  "pipeline_status": "success",
+  "document_id": "8943cdf2265d4052815d48f020f90a4d"
+}

@@ -1,0 +1,99 @@
+{
+  "document_name": "employment-agreement-2df40ee9.docx",
+  "word_count": 274,
+  "classification": {
+    "document_type": "Employment Agreement",
+    "confidence": 0.95,
+    "matched_keywords": [
+      "Employment Contract",
+      "Employer",
+      "Employee",
+      "Employment Term",
+      "Job Duties",
+      "Compensation",
+      "Intellectual Property",
+      "Confidentiality",
+      "Termination",
+      "Governing Law"
+    ],
+    "all_scores": {},
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "summary": {
+    "document_name": "12dacf9a0d3d4da397686c8353c0a78f.docx",
+    "document_type": "Employment Agreement",
+    "summary": "This document is an Employment Agreement between shayaan shaikh (Employer) and tanish agre (Employee) for a 6-week internship. The agreement outlines the terms and conditions of the employment, including job duties, compensation, and confidentiality. The agreement also covers intellectual property rights, termination, and governing law. The document is a comprehensive contract that supersedes all prior negotiations and agreements between the parties.",
+    "important_headings": [
+      "Employment Term",
+      "Job Duties",
+      "Compensation",
+      "Intellectual Property",
+      "Confidentiality",
+      "Termination"
+    ],
+    "summary_word_count": 61,
+    "word_count": 274,
+    "number_of_headings": 0,
+    "number_of_tables": 0,
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "clauses": {
+    "document_name": "12dacf9a0d3d4da397686c8353c0a78f.docx",
+    "document_type": "Employment Agreement",
+    "number_of_found_clauses": 5,
+    "number_of_missing_clauses": 6,
+    "found_clauses": [
+      "Payment Clause",
+      "Termination Clause",
+      "Confidentiality Clause",
+      "Intellectual Property Rights Clause",
+      "Jurisdiction Clause"
+    ],
+    "missing_clauses": [
+      "Arbitration Clause",
+      "Notice Period Clause",
+      "Liability Clause",
+      "Indemnity Clause",
+      "Force Majeure Clause",
+      "Dispute Resolution Clause"
+    ],
+    "clause_summary": {
+      "Payment Clause": "Present",
+      "Termination Clause": "Present",
+      "Confidentiality Clause": "Present",
+      "Arbitration Clause": "Missing",
+      "Notice Period Clause": "Missing",
+      "Liability Clause": "Missing",
+      "Intellectual Property Rights Clause": "Present",
+      "Indemnity Clause": "Missing",
+      "Jurisdiction Clause": "Present",
+      "Force Majeure Clause": "Missing",
+      "Dispute Resolution Clause": "Missing"
+    },
+    "matched_keywords": {
+      "Payment Clause": [
+        "The Employer agrees to pay the Employee a monthly stipend of Rs. 2500"
+      ],
+      "Termination Clause": [
+        "Either party may terminate this Agreement by giving 2 week's notice in writing to the other party"
+      ],
+      "Confidentiality Clause": [
+        "The Employee shall maintain the confidentiality of all information and materials of the Employer"
+      ],
+      "Intellectual Property Rights Clause": [
+        "all intellectual property rights in any work created by the Employee during the term of this Agreement shall vest with the Employer"
+      ],
+      "Jurisdiction Clause": [
+        "This Agreement shall be governed by and construed in accordance with the laws of the state of Maharashtra"
+      ]
+    },
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "used_ai": true,
+  "ai_fallback_triggered": false,
+  "pipeline_status": "success",
+  "document_id": "12dacf9a0d3d4da397686c8353c0a78f"
+}

@@ -1,0 +1,64 @@
+{
+  "document_name": "BASKETBALL BOYS.docx",
+  "word_count": 0,
+  "classification": {
+    "document_type": "Unknown",
+    "confidence": 0.0,
+    "matched_keywords": [],
+    "all_scores": {},
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "summary": {
+    "document_name": "270ab338db334f5798300789e337f8a5.docx",
+    "document_type": "Legal Document",
+    "summary": "The provided text does not contain sufficient information to generate a summary. The document type is classified as a Legal Document, but the text is empty. Further details are required to create a meaningful summary. Please provide the complete document text for a more accurate summary.",
+    "important_headings": [],
+    "summary_word_count": 46,
+    "word_count": 0,
+    "number_of_headings": 0,
+    "number_of_tables": 1,
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "clauses": {
+    "document_name": "270ab338db334f5798300789e337f8a5.docx",
+    "document_type": "Unknown",
+    "number_of_found_clauses": 0,
+    "number_of_missing_clauses": 11,
+    "found_clauses": [],
+    "missing_clauses": [
+      "Payment Clause",
+      "Termination Clause",
+      "Confidentiality Clause",
+      "Arbitration Clause",
+      "Notice Period Clause",
+      "Liability Clause",
+      "Intellectual Property Rights Clause",
+      "Indemnity Clause",
+      "Jurisdiction Clause",
+      "Force Majeure Clause",
+      "Dispute Resolution Clause"
+    ],
+    "clause_summary": {
+      "Payment Clause": "Missing",
+      "Termination Clause": "Missing",
+      "Confidentiality Clause": "Missing",
+      "Arbitration Clause": "Missing",
+      "Notice Period Clause": "Missing",
+      "Liability Clause": "Missing",
+      "Intellectual Property Rights Clause": "Missing",
+      "Indemnity Clause": "Missing",
+      "Jurisdiction Clause": "Missing",
+      "Force Majeure Clause": "Missing",
+      "Dispute Resolution Clause": "Missing"
+    },
+    "matched_keywords": {},
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "used_ai": true,
+  "ai_fallback_triggered": false,
+  "pipeline_status": "success",
+  "document_id": "270ab338db334f5798300789e337f8a5"
+}

@@ -1,0 +1,89 @@
+{
+  "document_name": "loan-agreement-036c346d.docx",
+  "word_count": 344,
+  "classification": {
+    "document_type": "Loan Agreement",
+    "confidence": 0.86,
+    "matched_keywords": [
+      "loan agreement",
+      "borrower",
+      "lender"
+    ],
+    "all_scores": {
+      "Loan Agreement": 18,
+      "Terms and Conditions": 2,
+      "Employment Agreement": 1
+    },
+    "method": "rule_based",
+    "fallback_used": true,
+    "fallback_reason": "Groq API call failed:\nRequest timed out."
+  },
+  "summary": {
+    "document_name": "55c9d0d9028a49949f2fc12d50756ca3.docx",
+    "document_type": "Loan Agreement",
+    "summary": "This document appears to be a Loan Agreement. No distinct section headings were found to summarize further.",
+    "important_headings": [],
+    "summary_word_count": 17,
+    "word_count": 344,
+    "number_of_headings": 0,
+    "number_of_tables": 0,
+    "method": "rule_based",
+    "fallback_used": true,
+    "fallback_reason": "Groq API call failed:\nConnection error."
+  },
+  "clauses": {
+    "document_name": "55c9d0d9028a49949f2fc12d50756ca3.docx",
+    "document_type": "Loan Agreement",
+    "number_of_found_clauses": 4,
+    "number_of_missing_clauses": 7,
+    "found_clauses": [
+      "Payment Clause",
+      "Arbitration Clause",
+      "Notice Period Clause",
+      "Jurisdiction Clause"
+    ],
+    "missing_clauses": [
+      "Termination Clause",
+      "Confidentiality Clause",
+      "Liability Clause",
+      "Intellectual Property Rights Clause",
+      "Indemnity Clause",
+      "Force Majeure Clause",
+      "Dispute Resolution Clause"
+    ],
+    "clause_summary": {
+      "Payment Clause": "Present",
+      "Termination Clause": "Missing",
+      "Confidentiality Clause": "Missing",
+      "Arbitration Clause": "Present",
+      "Notice Period Clause": "Present",
+      "Liability Clause": "Missing",
+      "Intellectual Property Rights Clause": "Missing",
+      "Indemnity Clause": "Missing",
+      "Jurisdiction Clause": "Present",
+      "Force Majeure Clause": "Missing",
+      "Dispute Resolution Clause": "Missing"
+    },
+    "matched_keywords": {
+      "Payment Clause": [
+        "payment"
+      ],
+      "Arbitration Clause": [
+        "arbitration"
+      ],
+      "Notice Period Clause": [
+        "notice period"
+      ],
+      "Jurisdiction Clause": [
+        "governing law"
+      ]
+    },
+    "method": "rule_based",
+    "fallback_used": true,
+    "fallback_reason": "Groq API call failed:\nConnection error."
+  },
+  "used_ai": true,
+  "ai_fallback_triggered": true,
+  "pipeline_status": "success",
+  "document_id": "55c9d0d9028a49949f2fc12d50756ca3"
+}

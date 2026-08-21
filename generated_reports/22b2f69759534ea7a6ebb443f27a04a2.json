@@ -1,0 +1,82 @@
+{
+  "document_name": "Employment-Agreement_TEMPLATE.docx",
+  "word_count": 707,
+  "classification": {
+    "document_type": "Employment Agreement",
+    "confidence": 0.96,
+    "matched_keywords": [
+      "employment agreement",
+      "employee",
+      "employer",
+      "job description"
+    ],
+    "all_scores": {
+      "Employment Agreement": 45,
+      "Non-Disclosure Agreement (NDA)": 1,
+      "Terms and Conditions": 1
+    },
+    "method": "rule_based",
+    "fallback_used": false
+  },
+  "summary": {
+    "document_name": "22b2f69759534ea7a6ebb443f27a04a2.docx",
+    "document_type": "Employment Agreement",
+    "summary": "This document appears to be an Employment Agreement. No distinct section headings were found to summarize further.",
+    "important_headings": [],
+    "summary_word_count": 17,
+    "word_count": 707,
+    "number_of_headings": 1,
+    "number_of_tables": 0,
+    "method": "rule_based",
+    "fallback_used": false
+  },
+  "clauses": {
+    "document_name": "22b2f69759534ea7a6ebb443f27a04a2.docx",
+    "document_type": "Employment Agreement",
+    "number_of_found_clauses": 2,
+    "number_of_missing_clauses": 9,
+    "found_clauses": [
+      "Termination Clause",
+      "Intellectual Property Rights Clause"
+    ],
+    "missing_clauses": [
+      "Payment Clause",
+      "Confidentiality Clause",
+      "Arbitration Clause",
+      "Notice Period Clause",
+      "Liability Clause",
+      "Indemnity Clause",
+      "Jurisdiction Clause",
+      "Force Majeure Clause",
+      "Dispute Resolution Clause"
+    ],
+    "clause_summary": {
+      "Payment Clause": "Missing",
+      "Termination Clause": "Present",
+      "Confidentiality Clause": "Missing",
+      "Arbitration Clause": "Missing",
+      "Notice Period Clause": "Missing",
+      "Liability Clause": "Missing",
+      "Intellectual Property Rights Clause": "Present",
+      "Indemnity Clause": "Missing",
+      "Jurisdiction Clause": "Missing",
+      "Force Majeure Clause": "Missing",
+      "Dispute Resolution Clause": "Missing"
+    },
+    "matched_keywords": {
+      "Termination Clause": [
+        "termination",
+        "terminate"
+      ],
+      "Intellectual Property Rights Clause": [
+        "copyright"
+      ]
+    },
+    "method": "rule_based",
+    "fallback_used": false
+  },
+  "used_ai": false,
+  "ai_fallback_triggered": false,
+  "pipeline_status": "success",
+  "document_id": "22b2f69759534ea7a6ebb443f27a04a2"
+}

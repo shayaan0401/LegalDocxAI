@@ -1,0 +1,64 @@
+{
+  "document_name": "Format-6-Weekly Diary (2).docx",
+  "word_count": 0,
+  "classification": {
+    "document_type": "Unknown",
+    "confidence": 0.0,
+    "matched_keywords": [],
+    "all_scores": {},
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "summary": {
+    "document_name": "601eb887982748d89b94f9c680a56f24.docx",
+    "document_type": "Legal Document",
+    "summary": "The provided text is insufficient to generate a detailed summary, as it appears to be empty or truncated. However, based on the classification, it is identified as a legal document. Further information is required to provide a comprehensive summary. The document's purpose and main clauses cannot be determined without the full text.",
+    "important_headings": [],
+    "summary_word_count": 52,
+    "word_count": 0,
+    "number_of_headings": 0,
+    "number_of_tables": 0,
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "clauses": {
+    "document_name": "601eb887982748d89b94f9c680a56f24.docx",
+    "document_type": "Unknown",
+    "number_of_found_clauses": 0,
+    "number_of_missing_clauses": 11,
+    "found_clauses": [],
+    "missing_clauses": [
+      "Payment Clause",
+      "Termination Clause",
+      "Confidentiality Clause",
+      "Arbitration Clause",
+      "Notice Period Clause",
+      "Liability Clause",
+      "Intellectual Property Rights Clause",
+      "Indemnity Clause",
+      "Jurisdiction Clause",
+      "Force Majeure Clause",
+      "Dispute Resolution Clause"
+    ],
+    "clause_summary": {
+      "Payment Clause": "Missing",
+      "Termination Clause": "Missing",
+      "Confidentiality Clause": "Missing",
+      "Arbitration Clause": "Missing",
+      "Notice Period Clause": "Missing",
+      "Liability Clause": "Missing",
+      "Intellectual Property Rights Clause": "Missing",
+      "Indemnity Clause": "Missing",
+      "Jurisdiction Clause": "Missing",
+      "Force Majeure Clause": "Missing",
+      "Dispute Resolution Clause": "Missing"
+    },
+    "matched_keywords": {},
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "used_ai": true,
+  "ai_fallback_triggered": false,
+  "pipeline_status": "success",
+  "document_id": "601eb887982748d89b94f9c680a56f24"
+}

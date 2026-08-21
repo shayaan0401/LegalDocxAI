@@ -1,0 +1,100 @@
+{
+  "document_name": "loan-agreement-036c346d.docx",
+  "word_count": 344,
+  "classification": {
+    "document_type": "Loan Agreement",
+    "confidence": 0.99,
+    "matched_keywords": [
+      "Loan Agreement",
+      "Lender",
+      "Borrower",
+      "Loan Amount",
+      "Loan Tenure",
+      "Repayment Terms",
+      "Interest",
+      "Security Provisions",
+      "Default",
+      "Notice"
+    ],
+    "all_scores": {},
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "summary": {
+    "document_name": "e5ecdecc68f94083a31332e896caa887.docx",
+    "document_type": "Loan Agreement",
+    "summary": "This document is a Loan Agreement between Shayaan (Lender) and Tanish (Borrower) for a house loan of Rs. 75,000 with a 6-month tenure. The agreement outlines the loan terms, repayment terms, security provisions, and default procedures. It also specifies the governing law and dispute resolution mechanism. The agreement constitutes the entire understanding between the parties and can only be amended in writing.",
+    "important_headings": [
+      "Introduction",
+      "Loan Terms",
+      "Repayment Terms",
+      "Security Provisions",
+      "Default and Notice",
+      "Governing Law",
+      "Entire Agreement",
+      "Amendments"
+    ],
+    "summary_word_count": 62,
+    "word_count": 344,
+    "number_of_headings": 0,
+    "number_of_tables": 0,
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "clauses": {
+    "document_name": "e5ecdecc68f94083a31332e896caa887.docx",
+    "document_type": "Loan Agreement",
+    "number_of_found_clauses": 5,
+    "number_of_missing_clauses": 7,
+    "found_clauses": [
+      "Payment Clause",
+      "Notice Period Clause",
+      "Arbitration Clause",
+      "Jurisdiction Clause",
+      "Loan Agreement"
+    ],
+    "missing_clauses": [
+      "Termination Clause",
+      "Confidentiality Clause",
+      "Liability Clause",
+      "Intellectual Property Rights Clause",
+      "Indemnity Clause",
+      "Force Majeure Clause",
+      "Dispute Resolution Clause"
+    ],
+    "clause_summary": {
+      "Payment Clause": "Present",
+      "Termination Clause": "Missing",
+      "Confidentiality Clause": "Missing",
+      "Arbitration Clause": "Present",
+      "Notice Period Clause": "Present",
+      "Liability Clause": "Missing",
+      "Intellectual Property Rights Clause": "Missing",
+      "Indemnity Clause": "Missing",
+      "Jurisdiction Clause": "Present",
+      "Force Majeure Clause": "Missing",
+      "Dispute Resolution Clause": "Missing"
+    },
+    "matched_keywords": {
+      "Payment Clause": [
+        "The Borrower shall repay the Loan Amount along with interest at the rate of 12% per annum",
+        "The Borrower shall repay the Loan Amount in equal monthly installments"
+      ],
+      "Arbitration Clause": [
+        "Any disputes arising out of or in connection with this Agreement shall be resolved through arbitration"
+      ],
+      "Notice Period Clause": [
+        "the Lender may serve a notice on the Borrower requiring the Borrower to make the payment within 30 days from the date of the notice"
+      ],
+      "Jurisdiction Clause": [
+        "This Agreement shall be governed by and construed in accordance with the laws of the state of Maharashtra"
+      ]
+    },
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "used_ai": true,
+  "ai_fallback_triggered": false,
+  "pipeline_status": "success",
+  "document_id": "e5ecdecc68f94083a31332e896caa887"
+}

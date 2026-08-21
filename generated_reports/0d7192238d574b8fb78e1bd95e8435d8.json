@@ -1,0 +1,98 @@
+{
+  "document_name": "rental-agreement-79988831.docx",
+  "word_count": 269,
+  "classification": {
+    "document_type": "Rental Agreement",
+    "confidence": 0.99,
+    "matched_keywords": [
+      "Rental Agreement",
+      "Landlord",
+      "Tenant",
+      "Premises",
+      "Term",
+      "Rent",
+      "Security Deposit",
+      "Maintenance",
+      "Termination",
+      "Governing Law"
+    ],
+    "all_scores": {},
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "summary": {
+    "document_name": "0d7192238d574b8fb78e1bd95e8435d8.docx",
+    "document_type": "Rental Agreement",
+    "summary": "This document is a Rental Agreement between a landlord and a tenant for the rental of a specific premises. The agreement outlines the terms and conditions of the rental, including the term, rent, deposit, maintenance, and termination. The agreement is governed by the laws of the state of Maharashtra and constitutes the entire agreement between the parties. The document includes signatures from both the landlord and the tenant to acknowledge their understanding and agreement to the terms.",
+    "important_headings": [
+      "Introduction",
+      "Term",
+      "Rent",
+      "Deposit",
+      "Maintenance",
+      "Termination",
+      "Governing Law"
+    ],
+    "summary_word_count": 77,
+    "word_count": 269,
+    "number_of_headings": 0,
+    "number_of_tables": 0,
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "clauses": {
+    "document_name": "0d7192238d574b8fb78e1bd95e8435d8.docx",
+    "document_type": "Rental Agreement",
+    "number_of_found_clauses": 4,
+    "number_of_missing_clauses": 7,
+    "found_clauses": [
+      "Payment Clause",
+      "Termination Clause",
+      "Liability Clause",
+      "Jurisdiction Clause"
+    ],
+    "missing_clauses": [
+      "Confidentiality Clause",
+      "Arbitration Clause",
+      "Notice Period Clause",
+      "Intellectual Property Rights Clause",
+      "Indemnity Clause",
+      "Force Majeure Clause",
+      "Dispute Resolution Clause"
+    ],
+    "clause_summary": {
+      "Payment Clause": "Present",
+      "Termination Clause": "Present",
+      "Confidentiality Clause": "Missing",
+      "Arbitration Clause": "Missing",
+      "Notice Period Clause": "Missing",
+      "Liability Clause": "Present",
+      "Intellectual Property Rights Clause": "Missing",
+      "Indemnity Clause": "Missing",
+      "Jurisdiction Clause": "Present",
+      "Force Majeure Clause": "Missing",
+      "Dispute Resolution Clause": "Missing"
+    },
+    "matched_keywords": {
+      "Payment Clause": [
+        "The monthly rent for the Premises shall be Rs. 45,000, payable on or before the 5th day of each month.",
+        "The Tenant shall pay a security deposit of Rs. 60,000, which shall be refundable at the end of the term,"
+      ],
+      "Termination Clause": [
+        "Either party may terminate this Agreement by giving the other party 20 days' written notice."
+      ],
+      "Liability Clause": [
+        "The Landlord shall be responsible for the maintenance and repair of the Premises, including all fixtures and appliances."
+      ],
+      "Jurisdiction Clause": [
+        "This Agreement shall be governed by and construed in accordance with the laws of the state of Maharashtra."
+      ]
+    },
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "used_ai": true,
+  "ai_fallback_triggered": false,
+  "pipeline_status": "success",
+  "document_id": "0d7192238d574b8fb78e1bd95e8435d8"
+}

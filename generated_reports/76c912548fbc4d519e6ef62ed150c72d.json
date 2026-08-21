@@ -1,0 +1,95 @@
+{
+  "document_name": "NDA.docx",
+  "word_count": 670,
+  "classification": {
+    "document_type": "NDA (Non-Disclosure Agreement)",
+    "confidence": 0.99,
+    "matched_keywords": [
+      "Nondisclosure Agreement",
+      "Confidential Information",
+      "Disclosing Party",
+      "Receiving Party",
+      "trade secret"
+    ],
+    "all_scores": {},
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "summary": {
+    "document_name": "76c912548fbc4d519e6ef62ed150c72d.docx",
+    "document_type": "NDA (Non-Disclosure Agreement)",
+    "summary": "This Non-Disclosure Agreement (NDA) is entered into between Apex Innovations Private Limited and BlueWave Technologies LLP to protect the confidentiality of certain proprietary and confidential information. The agreement outlines the obligations of the Receiving Party to maintain the confidentiality of the Disclosing Party's information and the exclusions from confidential information. The agreement also covers the time periods for which the nondisclosure provisions shall survive and the relationships between the parties. The agreement is binding on the representatives, assigns, and successors of each party.",
+    "important_headings": [
+      "Confidentiality",
+      "Exclusions",
+      "Obligations",
+      "Time Periods",
+      "Relationships",
+      "Severability",
+      "Integration",
+      "Waiver",
+      "Notice of Immunity"
+    ],
+    "summary_word_count": 83,
+    "word_count": 670,
+    "number_of_headings": 0,
+    "number_of_tables": 0,
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "clauses": {
+    "document_name": "76c912548fbc4d519e6ef62ed150c72d.docx",
+    "document_type": "NDA (Non-Disclosure Agreement)",
+    "number_of_found_clauses": 4,
+    "number_of_missing_clauses": 7,
+    "found_clauses": [
+      "Confidentiality Clause",
+      "Termination Clause",
+      "Notice Period Clause",
+      "Liability Clause"
+    ],
+    "missing_clauses": [
+      "Payment Clause",
+      "Arbitration Clause",
+      "Intellectual Property Rights Clause",
+      "Indemnity Clause",
+      "Jurisdiction Clause",
+      "Force Majeure Clause",
+      "Dispute Resolution Clause"
+    ],
+    "clause_summary": {
+      "Payment Clause": "Missing",
+      "Termination Clause": "Present",
+      "Confidentiality Clause": "Present",
+      "Arbitration Clause": "Missing",
+      "Notice Period Clause": "Present",
+      "Liability Clause": "Present",
+      "Intellectual Property Rights Clause": "Missing",
+      "Indemnity Clause": "Missing",
+      "Jurisdiction Clause": "Missing",
+      "Force Majeure Clause": "Missing",
+      "Dispute Resolution Clause": "Missing"
+    },
+    "matched_keywords": {
+      "Confidentiality Clause": [
+        "Confidential Information",
+        "Receiving Party shall hold and maintain the Confidential Information in strictest confidence"
+      ],
+      "Termination Clause": [
+        "The nondisclosure provisions of this Agreement shall survive the termination of this Agreement"
+      ],
+      "Notice Period Clause": [
+        "Receiving Party shall return all records, notes, and other materials pertaining to Confidential Information immediately upon written request from the Disclosing Party"
+      ],
+      "Liability Clause": [
+        "Receiving Party shall hold and maintain the Confidential Information in strictest confidence for the sole and exclusive benefit of the Disclosing Party"
+      ]
+    },
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "used_ai": true,
+  "ai_fallback_triggered": false,
+  "pipeline_status": "success",
+  "document_id": "76c912548fbc4d519e6ef62ed150c72d"
+}

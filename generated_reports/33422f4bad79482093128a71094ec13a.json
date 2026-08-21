@@ -1,0 +1,89 @@
+{
+  "document_name": "Loan-Agreement-LawRato3.docx",
+  "word_count": 431,
+  "classification": {
+    "document_type": "Loan Agreement",
+    "confidence": 0.99,
+    "matched_keywords": [
+      "LOAN AGREEMENT",
+      "lender",
+      "borrower",
+      "interest-free loan",
+      "terms and conditions",
+      "personal guarantee"
+    ],
+    "all_scores": {},
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "summary": {
+    "document_name": "33422f4bad79482093128a71094ec13a.docx",
+    "document_type": "Loan Agreement",
+    "summary": "This document is a Loan Agreement between Mr. Rajesh Sharma (the Lender) and Ms. Priya Verma (the Borrower), outlining the terms and conditions of an interest-free loan of Rs. 5,00,000 for a period of 5 years. The agreement includes provisions for repayment in monthly instalments and a personal guarantee from the Borrower. The document is a binding contract between the two parties, enforceable by law.",
+    "important_headings": [
+      "Loan Terms",
+      "Repayment",
+      "Personal Guarantee",
+      "Contractual Obligations"
+    ],
+    "summary_word_count": 65,
+    "word_count": 431,
+    "number_of_headings": 0,
+    "number_of_tables": 0,
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "clauses": {
+    "document_name": "33422f4bad79482093128a71094ec13a.docx",
+    "document_type": "Loan Agreement",
+    "number_of_found_clauses": 4,
+    "number_of_missing_clauses": 8,
+    "found_clauses": [
+      "Payment Clause",
+      "Loan Agreement",
+      "Termination Clause",
+      "Liability Clause"
+    ],
+    "missing_clauses": [
+      "Confidentiality Clause",
+      "Arbitration Clause",
+      "Notice Period Clause",
+      "Intellectual Property Rights Clause",
+      "Indemnity Clause",
+      "Jurisdiction Clause",
+      "Force Majeure Clause",
+      "Dispute Resolution Clause"
+    ],
+    "clause_summary": {
+      "Payment Clause": "Present",
+      "Termination Clause": "Present",
+      "Confidentiality Clause": "Missing",
+      "Arbitration Clause": "Missing",
+      "Notice Period Clause": "Missing",
+      "Liability Clause": "Present",
+      "Intellectual Property Rights Clause": "Missing",
+      "Indemnity Clause": "Missing",
+      "Jurisdiction Clause": "Missing",
+      "Force Majeure Clause": "Missing",
+      "Dispute Resolution Clause": "Missing"
+    },
+    "matched_keywords": {
+      "Payment Clause": [
+        "The Borrower hereby agrees and undertakes to return the loan of Rs. 5,00,000/- (Rupees Five Lakh Only), in monthly instalments, within the aforesaid period of 5 years",
+        "The said loan is required by the Borrower for a period of 5 years, commencing from 15/07/2026 and terminating on 15/07/2031"
+      ],
+      "Termination Clause": [
+        "The said loan is required by the Borrower for a period of 5 years, commencing from 15/07/2026 and terminating on 15/07/2031"
+      ],
+      "Liability Clause": [
+        "The Borrower hereby agrees and undertakes to return the loan of Rs. 5,00,000/- (Rupees Five Lakh Only), in monthly instalments, within the aforesaid period of 5 years and gives her personal guarantee for the same"
+      ]
+    },
+    "method": "groq_llm",
+    "fallback_used": false
+  },
+  "used_ai": true,
+  "ai_fallback_triggered": false,
+  "pipeline_status": "success",
+  "document_id": "33422f4bad79482093128a71094ec13a"
+}
