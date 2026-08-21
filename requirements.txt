@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-docx
+python-multipart
+httpx
+python-dotenv
+groq

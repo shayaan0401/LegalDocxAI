@@ -1,0 +1,131 @@
+================================================================================
+PROJECT DEPENDENCIES AND PYTHON LIBRARIES SUMMARY
+================================================================================
+
+PROJECT: Legal Document Processing Application
+DATE: 2026-08-17
+
+================================================================================
+DIRECT DEPENDENCIES (from requirements.txt)
+================================================================================
+
+Total Entries: 7 libraries
+
+Note: Pydantic is used directly by the backend but is not currently listed in
+requirements.txt. It should be added as an explicit dependency.
+
+1. fastapi (v: not specified)
+   - Web framework for building APIs
+   - Used for: API routing, request/response handling
+   - Status: USED ✓
+
+2. uvicorn (v: not specified)
+   - ASGI server implementation
+   - Used for: Running FastAPI application
+   - Status: USED ✓
+
+3. python-docx (v: not specified)
+   - Library for creating and reading .docx files
+   - Used for: Document processing, reading/writing Word documents
+   - Status: USED ✓
+
+4. python-multipart (v: not specified)
+   - Parsing of multipart/form-data requests
+   - Used for: Handling file uploads
+   - Status: USED ✓
+
+5. httpx (v: not specified)
+   - HTTP client library used internally by the Groq SDK
+   - Status: INDIRECT DEPENDENCY ✓ (Keep available; do not remove blindly)
+
+6. python-dotenv (v: not specified)
+   - Loading environment variables from .env files
+   - Used for: Configuration management
+   - Status: USED ✓
+
+7. groq (v: not specified)
+   - Groq API client for AI/LLM integration
+   - Used for: AI model calls, language processing
+   - Status: USED ✓
+
+8. pydantic (v: not specified; not currently listed in requirements.txt)
+   - Data validation and settings management
+   - Used for: Request/response validation in backend models and routes
+   - Status: USED ✓ (Add as an explicit dependency)
+
+Summary: 6 DIRECT ENTRIES ARE USED BY APPLICATION CODE | 1 INDIRECT ENTRY (httpx) IS REQUIRED BY GROQ | 1 USED PACKAGE (pydantic) IS MISSING FROM requirements.txt
+
+================================================================================
+PYTHON STANDARD LIBRARY MODULES USED
+================================================================================
+
+Total Standard Library Modules: 13
+
+1. logging        - Application logging and debugging
+2. json           - JSON serialization/deserialization
+3. os             - Operating system interactions
+4. pathlib        - Object-oriented file path handling
+5. dataclasses    - Decorator-based class definitions
+6. typing         - Type hints and annotations
+7. collections    - Data structures (deque, defaultdict)
+8. threading      - Thread synchronization (RLock)
+9. enum           - Enumeration types (StrEnum)
+10. re            - Regular expressions for text processing
+11. uuid          - UUID generation for unique identifiers
+12. datetime      - Date and time handling
+13. shutil        - File and directory operations
+
+================================================================================
+TECHNOLOGY STACK BREAKDOWN
+================================================================================
+
+WEB FRAMEWORK:
+  - FastAPI (with Pydantic for validation)
+  - Uvicorn (ASGI server)
+
+FILE PROCESSING:
+  - python-docx (Word document handling)
+  - python-multipart (File upload support)
+
+AI/LLM INTEGRATION:
+  - groq (AI model API client)
+
+CONFIGURATION:
+  - python-dotenv (Environment management)
+
+DATA PROCESSING:
+  - Collections, Dataclasses, Enum, UUID, DateTime, Regex, Path
+
+================================================================================
+RECOMMENDED ACTIONS
+================================================================================
+
+1. Add pydantic to requirements.txt
+   - The backend imports Pydantic directly for request and response models
+   - Keep httpx available because the Groq SDK depends on it
+
+2. DOCUMENT VERSION REQUIREMENTS
+   - Add specific version numbers to requirements.txt
+   - Example: fastapi>=0.104.0, uvicorn>=0.24.0
+
+3. OPTIONAL: ADD DEVELOPMENT DEPENDENCIES
+   - pytest (for testing)
+   - black (code formatting)
+   - flake8 (linting)
+   - mypy (type checking)
+
+================================================================================
+PROJECT STRUCTURE NOTES
+================================================================================
+
+Backend:
+  - Uses modular architecture with services, routes, utils, agent, models
+  - Agent-based document processing system
+  - Multiple services for document classification, clause extraction, summarization
+  - Template generation for legal agreements
+
+Frontend:
+  - Next.js based (TypeScript/JavaScript)
+  - Separate from Python backend dependencies
+
+================================================================================
